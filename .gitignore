@@ -8,6 +8,7 @@ tmp/
 *.egg-info/
 .ipynb_checkpoints/
 archive/
+.vscode/
 
 # Download fragments and temporary outputs
 *.tmp
