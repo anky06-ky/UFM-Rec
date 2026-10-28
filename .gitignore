@@ -7,6 +7,7 @@ tmp/
 *.py[cod]
 *.egg-info/
 .ipynb_checkpoints/
+.pytest_cache/
 archive/
 .vscode/
 
@@ -18,6 +19,10 @@ archive/
 *.part[0-9]
 *.tar
 *.parquet
+/bundle_*.zip
+/continuation_delta*.zip
+/probe_evidence.zip
+/ufm-rec-demo*.json
 
 # Reproducible data and trained artifacts (too large for Git)
 *.gz
@@ -27,6 +32,7 @@ archive/
 *.pt
 runs/
 data/raw/
+data/processed/**/demo_images/
 
 # Local credentials and machine-specific settings
 .env
